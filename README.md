@@ -30,6 +30,7 @@ See `.env.example`. Set them in Vercel, never in this repo.
 
 | Name | Needed for | Required |
 |---|---|---|
+| `NEXT_PUBLIC_ALLOW_INDEXING` | Lets Google index the site. Leave unset until launch | No |
 | `NEXT_PUBLIC_SITE_URL` | Sitemap, canonical links | Yes in production |
 | `NEXT_PUBLIC_STRIPE_REPORT_URL` | "Order the Assurance Report" buttons | No (falls back to contact page) |
 | `RESEND_API_KEY` | Sending form submissions by email | Yes in production |

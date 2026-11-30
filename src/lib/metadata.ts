@@ -20,6 +20,6 @@ export function pageMetadata(opts: {
       siteName: site.name,
       type: "website",
     },
-    robots: opts.noindex ? { index: false, follow: false } : undefined,
+    robots: opts.noindex || !site.allowIndexing ? { index: false, follow: false } : undefined,
   };
 }

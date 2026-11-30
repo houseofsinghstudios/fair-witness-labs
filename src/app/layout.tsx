@@ -25,6 +25,9 @@ export const metadata: Metadata = {
     default: `${site.name} | Independent testing for online stores`,
     template: `%s | ${site.name}`,
   },
+  robots: site.allowIndexing
+    ? undefined
+    : { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
   description:
     "Can every shopper buy from your store? We test your checkout by hand, record what we see with dates, and give your developer clear findings. Free check.",
 };
@@ -39,7 +42,6 @@ const organizationSchema = {
   name: site.name,
   url: site.url,
   email: site.email,
-  parentOrganization: { "@type": "Organization", name: site.parentCompany },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

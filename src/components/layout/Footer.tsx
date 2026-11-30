@@ -30,12 +30,12 @@ export function Footer() {
         </div>
         <div className="site-footer__legal">
           <p>
-            {site.name} is an independent testing service and a business name of {site.parentCompany}
-            {site.postalAddress ? `, ${site.postalAddress}` : ", Toronto, Canada"}. We are not a law firm and do
-            not give legal advice. Results describe what we observed on the dates shown and may not reflect
+            {site.name} is an independent testing service based in Toronto, Canada
+            {site.postalAddress ? ` (${site.postalAddress})` : ""}. We are not a law firm and do not give legal
+            advice. Results describe what we observed on the dates shown and may not reflect
             later changes to a store.
           </p>
-          <p>© {year} {site.parentCompany}</p>
+          <p>© {year} {site.name}</p>
         </div>
       </div>
     </footer>

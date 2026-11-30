@@ -9,7 +9,11 @@ export const site = {
   signature: "We test. Your developer fixes.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://fairwitnesslabs.com",
   email: "hello@fairwitnesslabs.com",
-  parentCompany: "House of Singh Studios Inc.",
+  /**
+   * Search engines stay out until launch. Set NEXT_PUBLIC_ALLOW_INDEXING=true in Vercel
+   * (production only) on launch day; every robots signal flips together.
+   */
+  allowIndexing: process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true",
   /** Business mailbox address. Leave empty until one exists; the footer hides the line. */
   postalAddress: "",
   leadTester: "Maninder Singh",

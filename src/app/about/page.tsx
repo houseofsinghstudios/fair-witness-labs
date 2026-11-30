@@ -48,7 +48,7 @@ export default function AboutPage() {
           Labs he tests stores by hand and signs every report he tests.
         </p>
         <p>
-          Fair Witness Labs is a business name of House of Singh Studios Inc., based in Toronto, Canada. We test
+          Fair Witness Labs is based in Toronto, Canada. We test
           stores that sell to shoppers in the United States.
         </p>
       </Section>

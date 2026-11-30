@@ -23,7 +23,7 @@ export default function PrivacyPage() {
     >
       <h2>Who we are</h2>
       <p>
-        Fair Witness Labs is a business name of {site.parentCompany}, Toronto, Canada. Contact us about privacy at{" "}
+        Fair Witness Labs is an independent testing service based in Toronto, Canada. Contact us about privacy at{" "}
         <a href={`mailto:${site.email}`}>{site.email}</a>.
       </p>
       <h2>What we collect</h2>

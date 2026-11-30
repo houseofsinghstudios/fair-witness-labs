@@ -10,7 +10,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
+    const robotsHeader = allowIndexing ? [] : [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }];
+    return [{ source: "/(.*)", headers: [...securityHeaders, ...robotsHeader] }];
   },
 };
 
