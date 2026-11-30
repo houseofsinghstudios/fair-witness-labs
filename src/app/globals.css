@@ -1132,3 +1132,8 @@ fieldset.field legend {
     background: CanvasText;
   }
 }
+
+#main:focus,
+#main:focus-visible {
+  outline: none;
+}
