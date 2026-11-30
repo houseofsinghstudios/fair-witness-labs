@@ -66,6 +66,7 @@ export const footerNav = [
     title: "Company",
     links: [
       { href: "/how-it-works", label: "How it works" },
+      { href: "/verify", label: "Verify a file" },
       { href: "/about", label: "About" },
       { href: "/agencies", label: "For agencies" },
       { href: "/demand-letter", label: "Demand letter" },

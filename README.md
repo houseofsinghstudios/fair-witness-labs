@@ -18,7 +18,8 @@ npm run dev          # http://localhost:3000
 | Form fields, labels and error messages | `src/lib/forms/definitions.ts` |
 | Form sending (Resend email API) | `src/lib/forms/deliver.ts` |
 | Colours, type, spacing (Exhibit design) | `src/app/globals.css` (tokens at the top) |
-| Evidence visuals (hero exhibit, session transcript) | `src/components/evidence/` |
+| Evidence visuals (hero exhibit, session transcript, evidence chain) | `src/components/evidence/` |
+| Verify a file page (SHA 256 in the browser, no upload) | `src/app/verify/`, `src/components/verify/` |
 | Pages | `src/app/<page>/page.tsx` |
 | Shared pieces (buttons, sections, FAQ, citations) | `src/components/ui/` |
 | Header, footer, mobile menu | `src/components/layout/` |

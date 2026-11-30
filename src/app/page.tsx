@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Exhibit } from "@/components/evidence/Exhibit";
+import { OnePixel } from "@/components/evidence/EvidenceChain";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Cite, SourceList } from "@/components/ui/Citations";
 import { CtaBand } from "@/components/ui/CtaBand";
@@ -137,7 +138,28 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section id="steps" title="From store address to dated record in three steps" surface>
+      <Section id="evidence-chain" title="Any change to our evidence can be detected. Including by us." surface>
+        <div className="split">
+          <div>
+            <p>
+              Every recording and screenshot gets a digital fingerprint the moment we capture it. The list of
+              fingerprints is then independently timestamped by an outside service, so the time doesn&apos;t rest
+              on our word either.
+            </p>
+            <p>
+              If anyone edits a file later, its fingerprint stops matching the one in your report. You can check
+              any file yourself, in your own browser.
+            </p>
+            <div className="actions" style={{ marginTop: "1.25rem" }}>
+              <Link href="/verify" className="text-link">Check a file</Link>
+              <Link href="/how-it-works#evidence-chain" className="text-link">How the evidence chain works</Link>
+            </div>
+          </div>
+          <OnePixel />
+        </div>
+      </Section>
+
+      <Section id="steps" title="From store address to dated record in three steps">
         <ol className="steps">
           <li>
             <div>
@@ -169,14 +191,14 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section id="offers" title="Start free. Go deeper when it's useful.">
+      <Section id="offers" title="Start free. Go deeper when it's useful." surface>
         <OfferSummary />
         <p className="small" style={{ marginTop: "1.25rem" }}>
           Monthly monitoring is coming soon. Ask about it when you order.
         </p>
       </Section>
 
-      <Section id="never" title="What we'll never tell you" surface>
+      <Section id="never" title="What we'll never tell you">
         <p>
           We will never tell you your store is safe, certified or protected. No honest tester can. We tell you
           what we saw, on what date, with the recording to prove it.

@@ -1,6 +1,8 @@
 import { Cite, SourceList } from "@/components/ui/Citations";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { Transcript, exampleSession } from "@/components/evidence/Transcript";
+import { EvidenceChain, OnePixel } from "@/components/evidence/EvidenceChain";
+import Link from "next/link";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { pageMetadata } from "@/lib/metadata";
@@ -68,7 +70,7 @@ export default function HowItWorksPage() {
         </p>
         <ul className="facts">
           <li>Every step is screen recorded with the date and time visible.</li>
-          <li>Every screenshot and recording gets a digital fingerprint (a unique code calculated from the file). If anyone changes the file later, even by one pixel, the code no longer matches. So anyone can check that the evidence is exactly what we captured that day.</li>
+          <li>Every screenshot and recording gets a digital fingerprint and is independently timestamped. <Link href="#evidence-chain">How that works</Link>.</li>
           <li>Every report has a scope statement: which pages, which dates, which browsers and tools, and what we didn&apos;t test.</li>
           <li>The report is signed by the person who did the testing.</li>
         </ul>
@@ -77,14 +79,47 @@ export default function HowItWorksPage() {
         </div>
       </Section>
 
-      <Section id="people-ai" title="A person tests. AI helps with the paperwork." surface>
+      <Section id="evidence-chain" title="The evidence chain: how you can tell nothing was changed" surface>
+        <p>
+          A record is only useful if nobody can quietly rewrite it, including us. So every file goes through the
+          same four steps, in this order, before it reaches your report.
+        </p>
+        <EvidenceChain />
+        <div className="split" style={{ marginTop: "3.5rem" }}>
+          <div>
+            <h3>What a fingerprint is</h3>
+            <p>
+              A SHA 256 fingerprint is a 64 character code calculated from every byte of a file. The same file
+              always gives the same code. Change anything, even one pixel or one frame, and the code is completely
+              different. It&apos;s the same method banks and software companies use to check files.
+            </p>
+            <h3>Why an outside timestamp</h3>
+            <p>
+              A fingerprint shows a file hasn&apos;t changed since the list was made. The timestamp shows when the
+              list was made. Because an independent service signs that time, it doesn&apos;t depend on our clock or
+              our word.
+            </p>
+            <h3>What it can&apos;t tell you</h3>
+            <p>
+              It shows the files are the ones we captured, at the time shown. It doesn&apos;t make a finding right
+              or wrong, and it isn&apos;t a legal opinion on how evidence is used. That&apos;s for your lawyer.
+            </p>
+            <p>
+              <Link href="/verify" className="text-link">Check a file from your report</Link>
+            </p>
+          </div>
+          <OnePixel />
+        </div>
+      </Section>
+
+      <Section id="people-ai" title="A person tests. AI helps with the paperwork.">
         <p>
           A person runs every test by hand and checks every finding before it reaches you. We use AI to help
           organise evidence and draft plain English write ups. Nothing reaches you that a person hasn&apos;t checked.
         </p>
       </Section>
 
-      <Section id="never-do" title="What we never do on your store">
+      <Section id="never-do" title="What we never do on your store" surface>
         <ul>
           <li>Log in to your store admin</li>
           <li>Enter payment details or place real orders</li>
@@ -94,7 +129,7 @@ export default function HowItWorksPage() {
         </ul>
       </Section>
 
-      <Section id="independence" title="Why we don't fix what we find" surface>
+      <Section id="independence" title="Why we don't fix what we find">
         <p>
           An auditor doesn&apos;t keep the books they check. In the same way, we don&apos;t fix the stores we test.
           We don&apos;t sell code, widgets or apps, and we don&apos;t take a cut from anyone who does.
@@ -107,7 +142,7 @@ export default function HowItWorksPage() {
         <p className="pull">We test. Your developer fixes.</p>
       </Section>
 
-      <Section id="limits" title="What testing can't tell you">
+      <Section id="limits" title="What testing can't tell you" surface>
         <p>
           No test covers every page, device and shopper. A result describes what we saw on the dates shown; your
           store may change the next day. And no tester can tell you whether your store meets the law. That&apos;s

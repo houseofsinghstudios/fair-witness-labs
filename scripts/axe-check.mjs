@@ -18,7 +18,7 @@ const pages = [
   "/", "/free-check", "/pricing", "/how-it-works", "/demand-letter", "/agencies", "/about", "/faq",
   "/contact", "/contact?topic=demand-letter", "/privacy", "/terms", "/disclaimer", "/accessibility",
   "/thanks/free-check", "/thanks/contact", "/thanks/demand-letter", "/thanks/partner",
-  "/order/thanks", "/order/cancelled", "/this-page-does-not-exist",
+  "/order/thanks", "/verify", "/order/cancelled", "/this-page-does-not-exist",
 ];
 
 async function audit(page, label) {

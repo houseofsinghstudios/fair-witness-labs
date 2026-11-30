@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 const paths = [
   "/", "/free-check", "/pricing", "/how-it-works", "/demand-letter", "/agencies",
-  "/about", "/faq", "/contact", "/privacy", "/terms", "/disclaimer", "/accessibility",
+  "/about", "/faq", "/contact", "/privacy", "/terms", "/disclaimer", "/accessibility", "/verify",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -1478,3 +1478,163 @@ fieldset.field legend {
 .page-hero + .section:not(.section--surface) {
   padding-top: 0.5rem;
 }
+
+/* Fingerprints and the evidence chain */
+code {
+  font-family: var(--font-tx);
+  font-size: 0.95em;
+}
+
+.fingerprint {
+  display: block;
+  font-family: var(--font-tx);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  word-spacing: 0.15em;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.chain {
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem 0 0;
+  display: grid;
+  gap: 1.5rem;
+  counter-reset: chain;
+}
+
+@media (min-width: 64rem) {
+  .chain {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+  }
+}
+
+.chain__step {
+  counter-increment: chain;
+  position: relative;
+  margin: 0;
+  background: var(--paper);
+  border: var(--edge);
+  padding: 1.5rem 1.4rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.section--surface .chain__step {
+  background: var(--paper);
+}
+
+@media (min-width: 64rem) {
+  .chain__step + .chain__step {
+    border-left: 0;
+  }
+}
+
+.chain__step::before {
+  content: counter(chain);
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--card);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.chain__step h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.chain__step p {
+  font-size: 0.975rem;
+}
+
+.chain__record {
+  margin: auto 0 0;
+  background: var(--tape);
+  padding: 0.6rem 0.75rem;
+  font-family: var(--font-tx);
+  font-size: 0.85rem !important;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.chain__record .fingerprint {
+  font-size: 0.85rem;
+}
+
+.onepixel {
+  margin: 0;
+  border: var(--edge);
+  background: var(--card);
+}
+
+.section--surface .onepixel {
+  background: var(--paper);
+}
+
+.onepixel__row {
+  padding: 1.1rem 1.25rem;
+}
+
+.onepixel__row + .onepixel__row {
+  border-top: var(--edge);
+}
+
+.onepixel__label {
+  font-weight: 650;
+  margin-bottom: 0.4rem;
+}
+
+.onepixel__row--changed .fingerprint {
+  color: var(--mark);
+}
+
+.onepixel figcaption {
+  padding: 0.75rem 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+/* Verify a file */
+.input--file {
+  padding: 0.6rem;
+  cursor: pointer;
+}
+
+.input--file::file-selector-button {
+  font: inherit;
+  font-weight: 650;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  padding: 0.4rem 1rem;
+  margin-right: 0.9rem;
+  cursor: pointer;
+}
+
+.textarea--short {
+  min-height: 4.5rem;
+  font-family: var(--font-tx);
+}
+
+.verify-result:not(:empty) {
+  margin-top: 1.75rem;
+}
+
+.verify-result h2 {
+  font-size: 1.25rem;
+  font-variation-settings: "wdth" 108;
+  margin-bottom: 0.4rem;
+}
+
+.verify-result .fingerprint {
+  margin-top: 0.5rem;
+}
