@@ -14,7 +14,6 @@ export default function FreeCheckPage() {
   return (
     <>
       <PageHero
-        eyebrow="Free check"
         title={<>Get your free &ldquo;Can they buy?&rdquo; check</>}
         subhead="A person tests your store by hand and sends you a private one page result. Free, no call, no login to your store."
       />
@@ -34,7 +33,7 @@ export default function FreeCheckPage() {
               Your result usually arrives in about 2 business days. <Link href="/how-it-works">See how we test</Link>.
             </p>
           </div>
-          <div>
+          <div className="form-sheet">
             <h2 id="request-title" style={{ fontSize: "1.375rem" }}>Request your check</h2>
             <SiteForm
               formKey="free-check"

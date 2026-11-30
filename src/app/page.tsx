@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { EvidenceFrame } from "@/components/home/EvidenceFrame";
+import { Exhibit } from "@/components/evidence/Exhibit";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Cite, SourceList } from "@/components/ui/Citations";
 import { CtaBand } from "@/components/ui/CtaBand";
@@ -31,7 +31,6 @@ export default function HomePage() {
       <div className="hero">
         <div className="container hero__grid">
           <div>
-            <span className="section-label">Independent checkout testing</span>
             <h1>Can every shopper actually buy from your store?</h1>
             <p className="lede">
               Fair Witness Labs is an independent testing firm for US online stores. We walk your path to
@@ -48,14 +47,14 @@ export default function HomePage() {
               Free. No call. No login to your store. Your private result in about 2 business days.
             </p>
           </div>
-          <EvidenceFrame />
+          <Exhibit />
         </div>
       </div>
 
-      <Section id="checks" label="01 / What we check" title="Three questions we answer about your store">
+      <Section id="checks" title="Three questions we answer about your store">
         <div className="grid grid--3">
           <article className="card">
-            <span className="card__tag">Check A</span>
+            <span className="card__tag">Exhibit A</span>
             <h3>Can they buy?</h3>
             <p>
               We try to get from a product page to checkout using only a keyboard, then with a screen reader.
@@ -64,7 +63,7 @@ export default function HomePage() {
             </p>
           </article>
           <article className="card">
-            <span className="card__tag">Check B</span>
+            <span className="card__tag">Exhibit B</span>
             <h3>Does Decline mean decline?</h3>
             <p>
               We click Decline on your cookie banner as a new visitor and record whether ad and analytics tags
@@ -72,7 +71,7 @@ export default function HomePage() {
             </p>
           </article>
           <article className="card">
-            <span className="card__tag">Check C</span>
+            <span className="card__tag">Exhibit C</span>
             <h3>Are subscription terms clear?</h3>
             <p>
               If you sell subscribe and save, we check whether the price, how often it bills, that it renews,
@@ -87,7 +86,7 @@ export default function HomePage() {
         </p>
       </Section>
 
-      <Section id="why-now" label="02 / Context" title="Why owners are asking for a dated record now" surface>
+      <Section id="why-now" title="Why owners are asking for a dated record now" surface>
         <ul className="facts">
           <li>
             Federal website accessibility lawsuits reached <strong>3,117 in 2025, up 27%</strong> on the year
@@ -117,7 +116,7 @@ export default function HomePage() {
         </p>
       </Section>
 
-      <Section id="independence" label="03 / Independence" title="We test. Your developer fixes.">
+      <Section id="independence" title="We test. Your developer fixes.">
         <div className="split">
           <p className="pull">We don&apos;t fix your site, so we can tell you the truth about it.</p>
           <div>
@@ -138,7 +137,7 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section id="steps" label="04 / Process" title="From store address to dated record in three steps" surface>
+      <Section id="steps" title="From store address to dated record in three steps" surface>
         <ol className="steps">
           <li>
             <div>
@@ -170,14 +169,14 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section id="offers" label="05 / Offers" title="Start free. Go deeper when it's useful.">
+      <Section id="offers" title="Start free. Go deeper when it's useful.">
         <OfferSummary />
         <p className="small" style={{ marginTop: "1.25rem" }}>
           Monthly monitoring is coming soon. Ask about it when you order.
         </p>
       </Section>
 
-      <Section id="never" label="06 / Our limits" title="What we'll never tell you" surface>
+      <Section id="never" title="What we'll never tell you" surface>
         <p>
           We will never tell you your store is safe, certified or protected. No honest tester can. We tell you
           what we saw, on what date, with the recording to prove it.

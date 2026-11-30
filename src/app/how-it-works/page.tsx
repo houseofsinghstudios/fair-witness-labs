@@ -1,5 +1,6 @@
 import { Cite, SourceList } from "@/components/ui/Citations";
 import { CtaBand } from "@/components/ui/CtaBand";
+import { Transcript, exampleSession } from "@/components/evidence/Transcript";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { pageMetadata } from "@/lib/metadata";
@@ -18,27 +19,23 @@ export default function HowItWorksPage() {
   return (
     <>
       <PageHero
-        eyebrow="Method"
         title="What we test, how we test it, and what we write down"
         subhead="A person tests your store the way real shoppers do, records every step with the time showing, and tells you plainly what happened."
       />
 
-      <Section id="path" label="01 / The path" title="We test the path that makes you money">
+      <Section id="path" title="We test the path that makes you money">
         <p>
           Your shoppers don&apos;t read your whole site. They land, pick a product, add it to cart and check out.
           That&apos;s the path we test first, because a barrier there stops a sale.
         </p>
-        <ol className="never" aria-label="The buying path we test, in order" style={{ marginTop: "1.5rem" }}>
-          {path.map((p, i) => (
-            <li key={p}>
-              <span className="visually-hidden">Step {i + 1}: </span>
-              {String(i + 1).padStart(2, "0")} {p}
-            </li>
+        <ol className="path" aria-label="The buying path we test, in order">
+          {path.map((p) => (
+            <li key={p}>{p}</li>
           ))}
         </ol>
       </Section>
 
-      <Section id="checks" label="02 / The checks" title="Three checks, explained" surface>
+      <Section id="checks" title="Three checks, explained" surface>
         <div className="grid grid--3">
           <article className="card">
             <h3>Can they buy?</h3>
@@ -62,23 +59,32 @@ export default function HowItWorksPage() {
         </div>
       </Section>
 
-      <Section id="evidence" label="03 / Evidence" title="What we saw, when we saw it, with the recording to prove it">
+      <Section id="evidence" title="What we saw, when we saw it, with the recording to prove it">
+        <div className="split">
+        <div>
+        <p>
+          Alongside the screen recording, we write down every key press and everything the screen reader said,
+          to the second. Here is what that looks like when a shopper gets stuck.
+        </p>
         <ul className="facts">
           <li>Every step is screen recorded with the date and time visible.</li>
           <li>Every screenshot and recording gets a digital fingerprint (a unique code calculated from the file). If anyone changes the file later, even by one pixel, the code no longer matches. So anyone can check that the evidence is exactly what we captured that day.</li>
           <li>Every report has a scope statement: which pages, which dates, which browsers and tools, and what we didn&apos;t test.</li>
           <li>The report is signed by the person who did the testing.</li>
         </ul>
+        </div>
+        <Transcript {...exampleSession} />
+        </div>
       </Section>
 
-      <Section id="people-ai" label="04 / People and AI" title="A person tests. AI helps with the paperwork." surface>
+      <Section id="people-ai" title="A person tests. AI helps with the paperwork." surface>
         <p>
           A person runs every test by hand and checks every finding before it reaches you. We use AI to help
           organise evidence and draft plain English write ups. Nothing reaches you that a person hasn&apos;t checked.
         </p>
       </Section>
 
-      <Section id="never-do" label="05 / Boundaries" title="What we never do on your store">
+      <Section id="never-do" title="What we never do on your store">
         <ul>
           <li>Log in to your store admin</li>
           <li>Enter payment details or place real orders</li>
@@ -88,7 +94,7 @@ export default function HowItWorksPage() {
         </ul>
       </Section>
 
-      <Section id="independence" label="06 / Independence" title="Why we don't fix what we find" surface>
+      <Section id="independence" title="Why we don't fix what we find" surface>
         <p>
           An auditor doesn&apos;t keep the books they check. In the same way, we don&apos;t fix the stores we test.
           We don&apos;t sell code, widgets or apps, and we don&apos;t take a cut from anyone who does.
@@ -101,7 +107,7 @@ export default function HowItWorksPage() {
         <p className="pull">We test. Your developer fixes.</p>
       </Section>
 
-      <Section id="limits" label="07 / Limits" title="What testing can't tell you">
+      <Section id="limits" title="What testing can't tell you">
         <p>
           No test covers every page, device and shopper. A result describes what we saw on the dates shown; your
           store may change the next day. And no tester can tell you whether your store meets the law. That&apos;s

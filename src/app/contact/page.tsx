@@ -19,7 +19,6 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
   return (
     <>
       <PageHero
-        eyebrow="Contact"
         title="Talk to the person who tests your store"
         subhead="No sales team. Your message goes to the lead tester. We reply within 1 business day, Monday to Friday, US Eastern Time."
       />
@@ -32,7 +31,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
             </p>
             {site.postalAddress ? <p>Post: {site.postalAddress}</p> : null}
           </div>
-          <div>
+          <div className="form-sheet">
             <h2 id="contact-form-title" style={{ fontSize: "1.375rem" }}>Send a message</h2>
             <SiteForm
               formKey="contact"

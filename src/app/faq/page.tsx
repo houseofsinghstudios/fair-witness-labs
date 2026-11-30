@@ -68,7 +68,7 @@ const faqSchema = {
 export default function FaqPage() {
   return (
     <>
-      <PageHero eyebrow="FAQ" title="Questions, answered plainly" subhead="Grouped so you can find yours fast. Every answer starts with the direct answer." />
+      <PageHero title="Questions, answered plainly" subhead="Grouped so you can find yours fast. Every answer starts with the direct answer." />
       <section className="section section--flush" aria-label="Questions">
         <div className="container" style={{ maxWidth: "52rem" }}>
           {groups.map((g) => (

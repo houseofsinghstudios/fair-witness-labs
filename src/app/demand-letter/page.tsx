@@ -19,7 +19,6 @@ export default function DemandLetterPage() {
   return (
     <>
       <PageHero
-        eyebrow="Demand letter"
         title="Received a demand letter about your website?"
         subhead="You're not the first, and you're not alone. Here's a calm way to think about the next few days."
       />

@@ -17,7 +17,8 @@ npm run dev          # http://localhost:3000
 | Statistics and their sources | `src/lib/sources.ts` |
 | Form fields, labels and error messages | `src/lib/forms/definitions.ts` |
 | Form sending (Resend email API) | `src/lib/forms/deliver.ts` |
-| Colours, type, spacing (Lab report design) | `src/app/globals.css` (tokens at the top) |
+| Colours, type, spacing (Exhibit design) | `src/app/globals.css` (tokens at the top) |
+| Evidence visuals (hero exhibit, session transcript) | `src/components/evidence/` |
 | Pages | `src/app/<page>/page.tsx` |
 | Shared pieces (buttons, sections, FAQ, citations) | `src/components/ui/` |
 | Header, footer, mobile menu | `src/components/layout/` |

@@ -13,7 +13,6 @@ export default function OrderCancelledPage() {
   return (
     <div className="page-hero">
       <div className="container stack">
-        <span className="section-label">Payment</span>
         <h1>Your payment didn&apos;t go through.</h1>
         <p className="lede">Your bank declined the card or the page timed out. Nothing was charged. Try again, or use a different card.</p>
         <div className="actions">

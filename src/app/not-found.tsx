@@ -6,7 +6,6 @@ export default function NotFound() {
   return (
     <div className="page-hero">
       <div className="container">
-        <span className="section-label">404</span>
         <h1>We can&apos;t find that page.</h1>
         <p className="lede">
           It may have moved, or the link may have a typo. If you were looking for your result, use the link in your

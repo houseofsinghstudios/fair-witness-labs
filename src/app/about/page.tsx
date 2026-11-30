@@ -14,12 +14,11 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About"
         title="A fair witness reports only what they saw."
         subhead="That idea is our name, our method and our promise."
       />
 
-      <Section id="name" label="01 / The name" title="Where the name comes from" flush>
+      <Section id="name" title="Where the name comes from" flush>
         <p>
           In Robert Heinlein&apos;s novel <cite>Stranger in a Strange Land</cite>, a Fair Witness is a person trained
           to observe and report exactly what they saw, with no guesses and no opinions. Asked what colour a house
@@ -32,16 +31,16 @@ export default function AboutPage() {
         </p>
       </Section>
 
-      <Section id="rules" label="02 / Principles" title="Four rules we work by" surface>
-        <ol className="steps">
+      <Section id="rules" title="Four rules we work by" surface>
+        <ul className="principles">
           <li><div><h3>Facts, not verdicts.</h3><p>We describe what happened. We never call a store safe, certified or anything else we can&apos;t observe.</p></div></li>
           <li><div><h3>We don&apos;t fix what we test.</h3><p>No code, widgets or apps for sale. That&apos;s what keeps our findings honest.</p></div></li>
           <li><div><h3>Developers are the heroes.</h3><p>Your developer or agency makes your store better. We make their work visible, with dates.</p></div></li>
           <li><div><h3>Evidence that can&apos;t be rewritten.</h3><p>Every recording is dated and fingerprinted, because a record is only useful if no one can change it later.</p></div></li>
-        </ol>
+        </ul>
       </Section>
 
-      <Section id="who" label="03 / People" title="Who tests your store">
+      <Section id="who" title="Who tests your store">
         <p>
           <strong>Maninder Singh, lead tester.</strong> Maninder has spent his career as a creative director and
           designer of websites and customer journeys, including the paths shoppers take to buy. At Fair Witness
@@ -53,7 +52,7 @@ export default function AboutPage() {
         </p>
       </Section>
 
-      <Section id="ai" label="04 / AI" title="Where AI fits" surface>
+      <Section id="ai" title="Where AI fits" surface>
         <p>
           AI helps us organise evidence and draft plain English write ups, so we can test more stores carefully. A
           person does the testing, checks every finding and signs the report. AI never decides what goes in your

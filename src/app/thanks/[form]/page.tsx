@@ -70,7 +70,6 @@ export default async function ThanksPage({ params }: { params: Promise<{ form: s
   return (
     <div className="page-hero">
       <div className="container stack">
-        <span className="section-label">Received</span>
         <h1>{c.title}</h1>
         {c.body}
         <div className="actions">

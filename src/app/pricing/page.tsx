@@ -17,7 +17,6 @@ export default function PricingPage() {
   return (
     <>
       <PageHero
-        eyebrow="Pricing"
         title="Clear prices. No fixes to upsell."
         subhead="We only sell testing and dated evidence. Your developer or agency does the fixing, so there's nothing hidden at the end."
       />

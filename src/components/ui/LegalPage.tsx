@@ -7,7 +7,6 @@ export function LegalPage({ title, updated, summary, children }: Props) {
   return (
     <div className="page-hero">
       <div className="container prose">
-        <span className="section-label">Legal</span>
         <h1>{title}</h1>
         <p className="small">
           Last updated <time dateTime={updated}>{new Date(`${updated}T12:00:00Z`).toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time>

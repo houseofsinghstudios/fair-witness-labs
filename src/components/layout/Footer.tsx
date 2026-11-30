@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container">
         <div className="site-footer__grid">
           <div>
-            <p style={{ fontWeight: 600, marginBottom: "0.25rem" }}>{site.name}</p>
+            <p className="site-footer__name">{site.name}</p>
             <p className="small" style={{ marginBottom: "0.25rem" }}>{site.tagline}</p>
             <p className="small">{site.signature}</p>
             <p className="small">

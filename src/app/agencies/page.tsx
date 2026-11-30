@@ -16,7 +16,6 @@ export default function AgenciesPage() {
   return (
     <>
       <PageHero
-        eyebrow="For agencies and developers"
         title="You fix. We prove it."
         subhead="Fair Witness Labs tests online stores and records what we see. We never write code, sell fixes or take clients. You stay your client's developer. We give your work a dated, independent record."
       >
@@ -26,7 +25,7 @@ export default function AgenciesPage() {
         </div>
       </PageHero>
 
-      <Section id="forwarded" label="01 / Start here" title="Got one of our results from a client? Start here." surface>
+      <Section id="forwarded" title="Got one of our results from a client? Start here." surface>
         <ul className="facts">
           <li><strong>We&apos;re not after your work.</strong> We don&apos;t do fixes and we never will. It&apos;s in our terms.</li>
           <li><strong>Every finding is reproducible.</strong> Each one lists the page, the time, the browser, and a recording, so you can see exactly what we saw.</li>
@@ -35,16 +34,16 @@ export default function AgenciesPage() {
         </ul>
       </Section>
 
-      <Section id="why" label="02 / Why" title="Why agencies send stores our way">
-        <ol className="steps">
+      <Section id="why" title="Why agencies send stores our way">
+        <ul className="principles">
           <li><div><h3>Your work, on the record.</h3><p>A dated retest shows your client exactly what you fixed and when.</p></div></li>
           <li><div><h3>A neutral second opinion.</h3><p>Clients trust an independent tester&apos;s view of your work more than a self assessment. So do their lawyers.</p></div></li>
           <li><div><h3>Clear tickets, not vague scans.</h3><p>Findings are ranked by whether they block a purchase, with the WCAG reference and a recording.</p></div></li>
           <li><div><h3>No conflict.</h3><p>We never pitch our own fixes, apps or widgets to your client.</p></div></li>
-        </ol>
+        </ul>
       </Section>
 
-      <Section id="flow" label="03 / Process" title="How it works with an agency" surface>
+      <Section id="flow" title="How it works with an agency" surface>
         <ol className="steps">
           <li><p>Send us a client store (with your client&apos;s OK), or forward our result to your team.</p></li>
           <li><p>We test by hand and send findings to you and your client, or just you, as you prefer.</p></li>
@@ -53,7 +52,7 @@ export default function AgenciesPage() {
         </ol>
       </Section>
 
-      <Section id="finding" label="04 / Technical detail" title="For developers: what's in a finding">
+      <Section id="finding" title="For developers: what's in a finding">
         <p>Each finding in an Assurance Report includes:</p>
         <ul>
           <li>Page URL, time (ET), browser and version, assistive tech used</li>
@@ -70,7 +69,6 @@ export default function AgenciesPage() {
       <section className="section section--surface" id="partners" aria-labelledby="partners-title">
         <div className="container split">
           <div>
-            <span className="section-label">05 / Partner programme</span>
             <h2 id="partners-title">A partner programme is coming</h2>
             <p>
               We&apos;re building a programme for agencies that want regular, independent testing across their

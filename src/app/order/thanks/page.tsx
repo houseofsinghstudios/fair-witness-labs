@@ -12,7 +12,6 @@ export default function OrderThanksPage() {
   return (
     <div className="page-hero">
       <div className="container stack">
-        <span className="section-label">Order received</span>
         <h1>Thank you. Your Assurance Report is booked.</h1>
         <h2>What happens next</h2>
         <ol className="steps">
